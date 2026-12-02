@@ -1,0 +1,38 @@
+[
+  {
+    "model": "cnn_scratch",
+    "test_accuracy": 0.488,
+    "test_cross_entropy": 1.4127,
+    "test_macro_f1": 0.477,
+    "trainable_parameters": 288746,
+    "training_seconds": 20.68,
+    "inference_ms_per_image": 0.316,
+    "model_phase": "from scratch",
+    "additional_finetuning_seconds": "",
+    "frozen_phase_seconds": ""
+  },
+  {
+    "model": "partial_finetuning",
+    "test_accuracy": 0.796,
+    "test_cross_entropy": 0.6592,
+    "test_macro_f1": 0.7952,
+    "trainable_parameters": 1054090,
+    "training_seconds": 21.47,
+    "inference_ms_per_image": 1.368,
+    "model_phase": "fine-tuning",
+    "additional_finetuning_seconds": 16.71,
+    "frozen_phase_seconds": 4.75
+  },
+  {
+    "model": "frozen_backbone",
+    "test_accuracy": 0.792,
+    "test_cross_entropy": 0.6214,
+    "test_macro_f1": 0.7914,
+    "trainable_parameters": 12810,
+    "training_seconds": 4.75,
+    "inference_ms_per_image": 1.34,
+    "model_phase": "frozen feature extraction",
+    "additional_finetuning_seconds": "",
+    "frozen_phase_seconds": ""
+  }
+]
